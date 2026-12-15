@@ -2,8 +2,8 @@
   "edicao": "5.1",
   "arquivos": {
     "brandbook-consolidado.md": {
-      "sha256": "4a0418dd75d8490b691bfb34d5a1562d1ca2596b85c18f3ae43f3b9fdb3a8c51",
-      "bytes": 188771
+      "sha256": "a767ad709dd24d5a7d60b4d7d7d66f6c437382b20ace11d0eb313c9e3b552d9b",
+      "bytes": 190330
     },
     "dados/combinacoes-graficas.csv": {
       "sha256": "5206c92f565f6b654c8edeae3d8c3f552010393aff83152fe01bc74a34e329cb",
@@ -2118,8 +2118,8 @@
       "bytes": 23466
     },
     "regras/03-expressoes-visuais.md": {
-      "sha256": "6e6e1bbd9f64d9d180191ea29b6cbeb2861b0927e6a575b3518c42d296531905",
-      "bytes": 38309
+      "sha256": "295558d3fc08a1d9ae4e51369e86e1ffe5af350bb1e2acfd9b8c94533e0bf534",
+      "bytes": 39312
     },
     "regras/04-expressoes-sonoras.md": {
       "sha256": "d48eb469f23dd96b41c074802c4c7959855dd74a533f809c574232298deb69ca",
@@ -2150,8 +2150,8 @@
       "bytes": 12943
     },
     "regras/11-gradientes.md": {
-      "sha256": "57c86ff937836a5d8d229b28eada2494cc6ba508eec534eedf0636e01c1a43ad",
-      "bytes": 3292
+      "sha256": "0fce82a000a5609a8b5d32e6c5b68d4cc69e6e7fbf4a44130da118e6ba4e16bd",
+      "bytes": 3848
     }
   }
 }

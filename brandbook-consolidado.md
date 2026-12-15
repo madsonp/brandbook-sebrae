@@ -772,6 +772,8 @@ Com essa paleta diversa, podemos criar diferentes combinações, tornando nossa 
 
 *(pág. 68)*
 
+No arquivo, as 17 fichas das pp. 67 e 68 coincidem com esta tabela e com `dados/cores.csv` em Pantone, CMYK, RGB e hex. As amostras estão em sRGB. O CMYK está no texto, não na tinta do vetor. Na p. 68, o CMYK de Ipê está escrito “0 . 34 . 21 .0” e o de Umbu “13 . 0 . 48 .0”. Os números são os da ficha. Na p. 67 o cartão se chama Offwhite; uma miniatura no campo azul escreve Off white, com a mesma fórmula.
+
 [Referência visual p. 68](referencias-visuais/p-068.png)
 
 ### Como combinar as cores (RGB e CMYK) — págs. 69-75
@@ -791,6 +793,8 @@ O guia mostra, para as cores base mostradas (Offwhite, Céu, Azul e Atlântico) 
 ### Gradientes
 
 Como todo o povo brasileiro, gostamos da mistura de cores. Os gradientes feitos das nossas cores são utilizados no ambiente digital, na abordagem de diferentes assuntos. Eles são sempre compostos de duas cores (50% de cada) e com angulação de 45 graus.
+
+No arquivo, o fundo da p. 76 está a 45°, de Azul para Begônia. A marca de 50% fica no meio de uma barra horizontal do mesmo par; a transição é linear, sem parada dupla em 50%. Os 12 cartões da p. 77 e os 14 da p. 79 repetem os pares transcritos, com eixo de cor horizontal, em paralelogramos cuja aresta sobe a 77,8°. Na p. 77 o azul está escrito “Azul Sebrae”. Nas pp. 77 e 79 o rótulo do Tiê está “Tie”. Os fundos das pp. 78 e 80 estão a 45°. O da p. 80 vai de Menta a Acerola. O da p. 78 termina em RGB 160, 90, 209 e 17, 39, 120, fora da ficha.
 
 **Gradientes escuros** (pág. 77): a página mostra combinações específicas com Atlântico ou Azul Sebrae. Consultar os pares exatos na referência visual; a lista de cores não representa autorização para todas as combinações possíveis.
 
@@ -2683,6 +2687,8 @@ A p. 72 contém exemplos de composições reprovadas e lembra que novas possibil
 São 12 exemplos escuros na p. 77 e 14 claros na p. 79. A p. 76 determina uso digital, duas cores, 50% de cada e angulação de 45°. As pp. 78 e 80 mostram aplicações e intervalos visuais para texto e grafismos.
 
 **Limite da transcrição:** a relação de pares não é uma especificação de coordenadas ou de paradas CSS. Não interpretar “50% de cada” como ordem para colocar ambas as paradas em 50%, criando uma divisão abrupta. A transição e a integração com grafismos devem seguir os exemplos visuais.
+
+No arquivo, o fundo da p. 76 está a 45°, de Azul para Begônia. A marca de 50% fica no meio de uma barra horizontal do mesmo par; a função é linear. Os cartões das pp. 77 e 79 têm eixo de cor horizontal, em paralelogramos cuja aresta sobe a 77,8°. Os pares e as cores de ponta coincidem com a ficha. Na p. 77 o azul está escrito “Azul Sebrae”. Nas pp. 77 e 79 o rótulo do Tiê está “Tie”. Os fundos das pp. 78 e 80 estão a 45°. O da p. 80 vai de Menta a Acerola. O da p. 78 termina em RGB 160, 90, 209 e 17, 39, 120, fora da ficha.
 
 | Grupo | Cor 1 | Cor 2 | Fonte |
 | --- | --- | --- | --- |
