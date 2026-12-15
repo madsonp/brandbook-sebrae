@@ -2,8 +2,8 @@
   "edicao": "5.1",
   "arquivos": {
     "brandbook-consolidado.md": {
-      "sha256": "095bbf235d2d4bf93c6d8e73382706de0356e70ea22244515a9bc956eff5bf4e",
-      "bytes": 187685
+      "sha256": "4a0418dd75d8490b691bfb34d5a1562d1ca2596b85c18f3ae43f3b9fdb3a8c51",
+      "bytes": 188771
     },
     "dados/combinacoes-graficas.csv": {
       "sha256": "5206c92f565f6b654c8edeae3d8c3f552010393aff83152fe01bc74a34e329cb",
@@ -38,8 +38,8 @@
       "bytes": 1614
     },
     "dados/fontes-tipograficas.json": {
-      "sha256": "2388ec62966f8c55fa02f48c5ab02b4b0eb0dc7b2058a31d7a90da8762ef6d2a",
-      "bytes": 8828
+      "sha256": "5913edd9f1dd5e548a5a38af97df36f28a781683f320c4338849197ad2c855ea",
+      "bytes": 9610
     },
     "dados/gradientes.json": {
       "sha256": "f07b5a5b9319d25aca42345705cf023c853d5b436c6d02a48587590f19354ebe",
@@ -1082,8 +1082,8 @@
       "bytes": 25653
     },
     "LEIA-ME.md": {
-      "sha256": "b968c624f756f922f82a8bb7ad65836d552550ddfe221a9ca859e2d4173b2a64",
-      "bytes": 2003
+      "sha256": "cfb724709f6c500f4cbdd33f825788db200daa48a439b9fe25798123d7daad6f",
+      "bytes": 2093
     },
     "links-do-original.md": {
       "sha256": "f864beff0cbc011777c27bae9041a640205afea078663f0b83637506f92bf96a",
@@ -2118,20 +2118,20 @@
       "bytes": 23466
     },
     "regras/03-expressoes-visuais.md": {
-      "sha256": "96441d2c1430a60bc4c68a4cac3b2b414d133fd74c1150216ced61bddaa6fdef",
-      "bytes": 38109
+      "sha256": "6e6e1bbd9f64d9d180191ea29b6cbeb2861b0927e6a575b3518c42d296531905",
+      "bytes": 38309
     },
     "regras/04-expressoes-sonoras.md": {
       "sha256": "d48eb469f23dd96b41c074802c4c7959855dd74a533f809c574232298deb69ca",
       "bytes": 8853
     },
     "regras/05-arquitetura-de-marcas.md": {
-      "sha256": "2240d88ff6be1230b79e4056baa1b809c5870acc00ab82c20e8f003f1d060713",
-      "bytes": 43234
+      "sha256": "880ce5f8b7438bc92ecdc506f99f33710712e6cfd677304322dc540bec3e5bfb",
+      "bytes": 43790
     },
     "regras/06-assinaturas-e-regras-gerais.md": {
-      "sha256": "1819e5a012d7cdf96f52138b0c555673af04c8818e659a91db81fdfe2aa405d0",
-      "bytes": 22636
+      "sha256": "d0222d9ac26e70c5a8c43178eddc9640c032661e55600c1b44537d80623d19b0",
+      "bytes": 22966
     },
     "regras/07-inteligencia-artificial.md": {
       "sha256": "7a2b07f88159467f34e89262e6a73f085d879c0b99a48d944f2146a54f8457d3",

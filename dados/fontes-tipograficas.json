@@ -1,6 +1,6 @@
 {
   "edicao": "5.1",
-  "ciclo": 2,
+  "ciclo": 3,
   "escopo": "Registro da Campuni versão 2.000 e das medidas de corpo, entrelinha e entreletra lidas no PDF nas páginas 82–86 e 93. Não é regra nova do PDF nem orientação submetida ao Sebrae/NA.",
   "origem_dos_arquivos": "OTF fornecidos para este pacote e identificados como as fontes corrigidas da Campuni.",
   "familia": "Campuni",
@@ -165,11 +165,20 @@
     {
       "familia": "Univers LT Std",
       "nomes_embutidos": ["UniversLTStd-Bold", "UniversLTStd-BoldObl", "UniversLTStd-LightObl"],
-      "observacao": "Nenhum arquivo foi incluído. A regra de uso continua a do guia (logotipo em Univers Extra Bold Italic; descritivos e submarcas nos pesos indicados nas páginas). Estes ciclos não reinterpretaram esses pesos."
+      "observacao": "Nenhum arquivo foi incluído. O PDF não embute Extra Bold Italic nem Bold Italic. O texto vivo usa somente Univers LT Std Bold, Bold Oblique e Light Oblique. Bold Oblique corresponde ao itálico que as páginas chamam de Bold Italic. Light Oblique aparece só no exemplo reprovado Delta Fórum, p. 162. Nas pp. 66 e 198–201 não há texto Univers."
     }
   ],
+  "univers_no_pdf": {
+    "pesos_embutidos": ["UniversLTStd-Bold", "UniversLTStd-BoldObl", "UniversLTStd-LightObl"],
+    "extra_bold_italic_embutida": false,
+    "paginas_sem_texto_univers": [66, 198, 199, 200, 201],
+    "paginas_com_texto_univers": [152, 156, 157, 159, 160, 161, 162, 163, 168, 194],
+    "light_oblique": "Somente Delta Fórum, p. 162, exemplo reprovado.",
+    "bold_oblique": "Monolítico 01 e o Nomenome ao lado do logotipo na p. 152, a 30 pt.",
+    "bold": "Monolítico 02, inclusive o Nomenome antes da barra na p. 152, a 29,4 pt, e os exemplos da p. 163."
+  },
+  "pdfs_por_capitulo": "O texto extraível de cada página dos oito recortes coincide com a faixa correspondente de original.pdf.",
   "pendente_nos_proximos_ciclos": [
-    "Incluir e conferir a Figtree, se os arquivos forem fornecidos.",
-    "Incluir e conferir os pesos Univers aplicáveis ao logotipo e às submarcas."
+    "Incluir e conferir a Figtree, se os arquivos forem fornecidos."
   ]
 }

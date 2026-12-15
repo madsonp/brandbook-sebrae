@@ -75,6 +75,8 @@ Atuamos com três modelos de arquitetura. Cada um dos modelos apresentados repre
 
 *(pág. 152)*
 
+No arquivo, o “Nomenome” ao lado do logotipo está em Univers LT Std Bold Oblique, a 30 pt. O “Nomenome” antes da barra está em Univers LT Std Bold, a 29,4 pt. O logotipo SEBRAE dessa página não é texto Univers.
+
 [Referência visual p. 152](../referencias-visuais/p-152.png)
 
 ### 1. Presença da marca-mãe — Premissas para criação
@@ -148,7 +150,7 @@ Ilustramos aqui alguns exemplos do que **não fazer** na criação de submarcas:
 
 1. Não aplicar cores que não fazem parte da identidade. Não mudar a cor do logotipo Sebrae. *(exemplo: "SEBRAE Tec" em verde — reprovado)*
 2. Não alterar as proporções padronizadas. *(exemplo: "SEBRAE Tec" com o "Tec" desproporcionalmente grande — reprovado)*
-3. Não mudar a tipografia da submarca. *(exemplo: "SEBRAE TEC" com o "TEC" em fonte diferente — reprovado)*
+3. Não mudar a tipografia da submarca. *(exemplo: "SEBRAE TEC" em caixa alta — reprovado)* No arquivo, os “Tec” e “TEC” desta página estão em Univers LT Std Bold Oblique, a 42,8 pt, com um exemplar a 66,2 pt. Não há segunda família embutida.
 4. Não alterar a posição nem a ordem padrão dos elementos. *(exemplo: "Tec" acima de "SEBRAE" — reprovado)*
 5. Não criar símbolos fora do grid ou submarcas sem um símbolo. *(exemplo: "SEBRAE Tec" sem símbolo, ou com símbolo fora do grid — reprovado)*
 
@@ -184,7 +186,7 @@ Regra: localizado à esquerda do logo do Sebrae, separado por uma barra vertical
 | --- | --- | --- |
 | "Assessoria de Negócios \| SEBRAE" | ✓ Aprovado | Segue o padrão. |
 | "START Agro \| SEBRAE" | ✗ Não aprovado | Atenção com palavras em inglês; as cores estão fora do padrão recomendado da marca-mãe. |
-| "SEBRAE \| Delta Fórum" | ✗ Não aprovado | O nome está à direita, mas deve ficar à esquerda do logo Sebrae. A tipografia também deve ser Univers Bold; a peça mostrada não segue esse padrão. |
+| "SEBRAE \| Delta Fórum" | ✗ Não aprovado | O nome está à direita, mas deve ficar à esquerda do logo Sebrae. A tipografia deve ser Univers Bold. O nome mostrado está em Univers LT Std Light Oblique. |
 
 *(pág. 162)*
 
@@ -196,7 +198,7 @@ Ilustramos aqui alguns exemplos do que **não fazer** na criação de submarcas:
 
 1. Não aplicar cores que não fazem parte da identidade. Não mudar a cor do logotipo Sebrae. *(exemplo: "Feira Empreender" em verde ou azul escuro ao lado do logo Sebrae na cor original — reprovado)*
 2. Não alterar as proporções padronizadas. *(exemplo: "F E I R A empreender" com espaçamento distorcido, ou tamanho relativo errado em relação ao logo Sebrae — reprovado)*
-3. Não mudar a tipografia da submarca. *(exemplo: "FEIRA EMPREENDER" em fonte diferente do padrão — reprovado)*
+3. Não mudar a tipografia da submarca. *(exemplo: "FEIRA EMPREENDER" em caixa alta — reprovado)* No arquivo, esse exemplo continua em Univers LT Std Bold. A página não embute outra família. O “F E I R A” espacejado é o exemplo de proporção e também está em Univers LT Std Bold.
 4. Não alterar a posição nem a ordem padrão dos elementos. *(exemplo: logo Sebrae à esquerda do nome da submarca, ou barra na posição errada — reprovado)*
 5. Não criar símbolos fora do grid ou submarcas sem um símbolo. *(exemplo: ícone hexagonal fora do grid ao lado de "Feira Empreender" — reprovado)*
 

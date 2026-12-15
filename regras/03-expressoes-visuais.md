@@ -32,6 +32,8 @@ O logotipo do Sebrae foi criado no início dos anos 90 pelo escritório de arqui
 
 > As barras acompanham a mesma inclinação da tipografia. Família tipográfica Univers Extra Bold Italic, em maiúsculas.
 
+A página nomeia esse peso. O PDF não o embute: na p. 66 o logotipo não é texto Univers. A Univers presente no arquivo, em outras páginas, é somente LT Std Bold, Bold Oblique e Light Oblique.
+
 Essa é a configuração original e padrão do nosso logotipo. Por razões de propriedade industrial e de estratégia de comunicação, ela nunca deve ser alterada.
 
 *(pág. 66)*

@@ -22,6 +22,8 @@ Da mesma forma, nas aplicações de comunicação em que interagimos diretamente
 
 > Tipografia: Univers Extra Bold Italic. Azul: Pantone 2935 C.
 
+O PDF não embute Univers Extra Bold Italic nem Univers Bold Italic. Nas pp. 66 e 198–201 não há texto Univers: o logotipo está em curvas. A Univers do arquivo, noutras páginas, é somente LT Std Bold, Bold Oblique e Light Oblique. Bold Oblique é o nome do arquivo para o itálico que as páginas chamam de Bold Italic.
+
 A tipografia, as proporções e o posicionamento dos elementos aqui definidos nunca devem ser alterados. Para facilitar, disponibilizamos os arquivos fechados com as fontes em curvas.
 
 *(pág. 198)*
